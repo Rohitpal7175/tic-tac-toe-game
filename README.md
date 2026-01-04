@@ -27,7 +27,7 @@ Option to restart the game
 
 Open the game in a web browser
 
-Player X starts the game
+Player O starts the game
 
 Players take turns clicking on empty cells
 
